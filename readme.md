@@ -130,6 +130,7 @@ Implementations of the Lightning Network Protocol
 - [nanotip](https://github.com/ElementsProject/nanotip) - Lightning Tip Box (based on c-lightning); [Blog Post](https://blockstream.com/2018/03/24/tipping-on-lightning-with-nanotip-lapp.html)
 - [Carrot](https://earncarrot.com) - Rewards site that lets you earn Bitcoin via Lightning
 - [Satoshis.Stream](https://satoshis.stream) - Earn Lightning sats as a podcaster, easily
+- [SatWire](https://satwire.io) - Publish text, browser-encoded WebP images, or local SHA-256 file timestamps permanently into Bitcoin OP_RETURN outputs via Lightning payments (no account required)
 
 ## Developer Resources
 
