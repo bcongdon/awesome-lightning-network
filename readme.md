@@ -142,6 +142,7 @@ Implementations of the Lightning Network Protocol
 - [C-lightning-plugins](https://github.com/conscott/c-lightning-plugins) - Collection of plugin scripts to control c-lightning
 
 ### Tools
+* [XRPC](https://xrpc.sh) - Zero-KYC multi-chain blockchain RPC & 21-tool MCP server with autonomous Lightning L402 prepaid credit top-ups ($2 / 1M credits), plus free Bitcoin Esplora REST, Fulcrum Electrum, and OpenTimestamps.
 
 - [Polar](https://github.com/jamaljsr/polar) - One-click Bitcoin Lightning networks for local app development & testing
 - [Lightning Cash](https://ln.cash) - An app for gifting satoshis
